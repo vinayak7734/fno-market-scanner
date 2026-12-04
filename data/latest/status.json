@@ -1,26 +1,26 @@
 {
   "token": {
     "method": "totp",
-    "expires_at": "2026-12-03T02:29:19+05:30",
+    "expires_at": "2026-12-05T09:43:38+05:30",
     "state": "ok",
-    "last_check": "2026-12-02T02:29:19+05:30",
+    "last_check": "2026-12-04T09:43:39+05:30",
     "last_result": "ok",
     "message": "check-auth"
   },
-  "updated_at": "2026-12-02T02:30:24+05:30",
+  "updated_at": "2026-12-04T09:45:06+05:30",
   "jobs": {
     "build_universe": {
-      "last_run": "2026-12-02T02:29:24+05:30",
+      "last_run": "2026-12-04T09:43:45+05:30",
       "result": "ok",
       "message": "218 F&O stocks"
     },
     "previous_close": {
-      "last_run": "2026-12-02T02:30:24+05:30",
+      "last_run": "2026-12-04T09:45:06+05:30",
       "result": "ok",
       "message": "218 stocks"
     },
     "sectors": {
-      "last_run": "2026-12-02T02:30:24+05:30",
+      "last_run": "2026-12-04T09:45:06+05:30",
       "result": "ok",
       "message": "previous_close block updated"
     },
@@ -39,22 +39,12 @@
     {
       "job": "build_universe",
       "message": "9 F&O stocks have no sector in sectors.json: ACUTAAS, APARINDS, COROMANDEL, CUB, DATAPATTNS, ICICILIFE, KARURVYSYA, NAVINFLUOR, SYRMA",
-      "at": "2026-12-02T02:29:24+05:30"
+      "at": "2026-12-04T09:43:45+05:30"
     },
     {
       "job": "build_universe",
       "message": "4 symbols in sectors.json are not in today's F&O universe (ignored): BAJAJHLDNG, ICICIPRULI, IEX, IREDA",
-      "at": "2026-12-02T02:29:24+05:30"
-    },
-    {
-      "job": "previous_close",
-      "message": "Holiday calendar expected last session 2026-12-01, Dhan candles show 2026-11-30; using 2026-11-30. Check config/nse_holidays_*.json",
-      "at": "2026-12-02T02:30:24+05:30"
-    },
-    {
-      "job": "previous_close",
-      "message": "208 quote/candle previous-close mismatches: 360ONE (quote 1223.00 vs candle 1250.00), ABB (quote 7340.00 vs candle 7313.00), ABCAPITAL (quote 421.00 vs candle 427.15), ACUTAAS (quote 4115.00 vs candle 4085.00), ADANIENSOL (quote 1340.50 vs candle 1328.90), ADANIENT (quote 2618.00 vs candle 2639.10), ADANIGREEN (quote 1215.00 vs candle 1274.80), ADANIPORTS (quote 1867.60 vs candle 1854.00), ADANIPOWER (quote 200.55 vs candle 201.20), ALKEM (quote 5180.00 vs candle 5308.50), AMBER (quote 6806.50 vs candle 6810.00), AMBUJACEM (quote 386.60 vs candle 393.00), ANANDRATHI (quote 2442.00 vs candle 2440.00), ANGELONE (quote 385.05 vs candle 385.50), APARINDS (quote 14570.00 vs candle 14001.00), APLAPOLLO (quote 1587.40 vs candle 1603.80), APOLLOHOSP (quote 9110.00 vs candle 9094.00), ASHOKLEY (quote 148.10 vs candle 152.22), ASIANPAINT (quote 2586.40 vs candle 2546.10), ASTRAL (quote 1257.70 vs candle 1278.40)",
-      "at": "2026-12-02T02:30:24+05:30"
+      "at": "2026-12-04T09:43:45+05:30"
     }
   ]
 }
