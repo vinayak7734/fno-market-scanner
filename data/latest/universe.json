@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "dataset": "universe",
-  "trade_date": "2026-12-10",
-  "generated_at": "2026-12-10T23:35:21+05:30",
+  "trade_date": "2026-12-14",
+  "generated_at": "2026-12-12T00:59:36+05:30",
   "source": {
     "provider": "DHAN",
     "method": "instrument_master_detailed",
