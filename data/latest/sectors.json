@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "dataset": "sectors",
-  "trade_date": "2026-12-14",
-  "generated_at": "2026-12-12T01:00:38+05:30",
+  "trade_date": "2026-12-15",
+  "generated_at": "2026-12-15T00:39:39+05:30",
   "method": "equal_weight",
   "min_coverage_pct": 50.0,
   "thresholds": {
@@ -22,7 +22,7 @@
   "status": "ok",
   "previous_close": {
     "dataset": "previous_close",
-    "source_generated_at": "2026-12-12T01:00:38+05:30",
+    "source_generated_at": "2026-12-15T00:39:38+05:30",
     "source_status": "ok",
     "status": "ok",
     "thresholds": {
@@ -32,32 +32,85 @@
     "summary": {
       "sectors": 19,
       "with_average": 19,
-      "advancing": 5,
-      "declining": 14,
-      "highlighted_up": 0,
-      "highlighted_down": 3,
+      "advancing": 10,
+      "declining": 9,
+      "highlighted_up": 2,
+      "highlighted_down": 2,
       "missing": 0
     },
     "sectors": [
+      {
+        "sector": "Realty",
+        "constituents": 6,
+        "priced": 6,
+        "coverage_pct": 100.0,
+        "avg_change_percent": 3.37,
+        "highlight": "UP",
+        "advances": 6,
+        "declines": 0,
+        "unchanged": 0,
+        "highlighted_up": 1,
+        "highlighted_down": 0,
+        "top_gainer": {
+          "symbol": "LODHA",
+          "change_percent": 7.27
+        },
+        "top_loser": null,
+        "status": "ok",
+        "symbols": [
+          "DLF",
+          "GODREJPROP",
+          "LODHA",
+          "OBEROIRLTY",
+          "PHOENIXLTD",
+          "PRESTIGE"
+        ],
+        "rank": 1
+      },
+      {
+        "sector": "Healthcare",
+        "constituents": 3,
+        "priced": 3,
+        "coverage_pct": 100.0,
+        "avg_change_percent": 2.14,
+        "highlight": "UP",
+        "advances": 3,
+        "declines": 0,
+        "unchanged": 0,
+        "highlighted_up": 0,
+        "highlighted_down": 0,
+        "top_gainer": {
+          "symbol": "MAXHEALTH",
+          "change_percent": 2.85
+        },
+        "top_loser": null,
+        "status": "ok",
+        "symbols": [
+          "APOLLOHOSP",
+          "FORTIS",
+          "MAXHEALTH"
+        ],
+        "rank": 2
+      },
       {
         "sector": "Auto",
         "constituents": 11,
         "priced": 11,
         "coverage_pct": 100.0,
-        "avg_change_percent": 1.58,
+        "avg_change_percent": 1.49,
         "highlight": null,
-        "advances": 10,
-        "declines": 1,
+        "advances": 8,
+        "declines": 3,
         "unchanged": 0,
-        "highlighted_up": 0,
+        "highlighted_up": 1,
         "highlighted_down": 0,
         "top_gainer": {
-          "symbol": "M&M",
-          "change_percent": 3.39
+          "symbol": "FORCEMOT",
+          "change_percent": 5.93
         },
         "top_loser": {
-          "symbol": "HYUNDAI",
-          "change_percent": -0.01
+          "symbol": "HEROMOTOCO",
+          "change_percent": -2.8
         },
         "status": "ok",
         "symbols": [
@@ -73,164 +126,57 @@
           "TMPV",
           "TVSMOTOR"
         ],
-        "rank": 1
-      },
-      {
-        "sector": "Realty",
-        "constituents": 6,
-        "priced": 6,
-        "coverage_pct": 100.0,
-        "avg_change_percent": 0.52,
-        "highlight": null,
-        "advances": 3,
-        "declines": 3,
-        "unchanged": 0,
-        "highlighted_up": 0,
-        "highlighted_down": 0,
-        "top_gainer": {
-          "symbol": "PHOENIXLTD",
-          "change_percent": 1.69
-        },
-        "top_loser": {
-          "symbol": "PRESTIGE",
-          "change_percent": -0.85
-        },
-        "status": "ok",
-        "symbols": [
-          "DLF",
-          "GODREJPROP",
-          "LODHA",
-          "OBEROIRLTY",
-          "PHOENIXLTD",
-          "PRESTIGE"
-        ],
-        "rank": 2
-      },
-      {
-        "sector": "Consumer Durables & Retail",
-        "constituents": 19,
-        "priced": 19,
-        "coverage_pct": 100.0,
-        "avg_change_percent": 0.34,
-        "highlight": null,
-        "advances": 6,
-        "declines": 13,
-        "unchanged": 0,
-        "highlighted_up": 1,
-        "highlighted_down": 0,
-        "top_gainer": {
-          "symbol": "SWIGGY",
-          "change_percent": 19.15
-        },
-        "top_loser": {
-          "symbol": "VMM",
-          "change_percent": -4.45
-        },
-        "status": "ok",
-        "symbols": [
-          "AMBER",
-          "ASIANPAINT",
-          "BLUESTARCO",
-          "CROMPTON",
-          "DIXON",
-          "DMART",
-          "ETERNAL",
-          "HAVELLS",
-          "INDHOTEL",
-          "JUBLFOOD",
-          "KALYANKJIL",
-          "NYKAA",
-          "PAGEIND",
-          "PGEL",
-          "SWIGGY",
-          "TITAN",
-          "TRENT",
-          "VMM",
-          "VOLTAS"
-        ],
         "rank": 3
       },
       {
-        "sector": "Cement",
-        "constituents": 4,
-        "priced": 4,
+        "sector": "Insurance",
+        "constituents": 5,
+        "priced": 5,
         "coverage_pct": 100.0,
-        "avg_change_percent": 0.29,
+        "avg_change_percent": 1.38,
         "highlight": null,
-        "advances": 2,
-        "declines": 2,
+        "advances": 4,
+        "declines": 1,
         "unchanged": 0,
         "highlighted_up": 0,
         "highlighted_down": 0,
         "top_gainer": {
-          "symbol": "SHREECEM",
-          "change_percent": 1.09
+          "symbol": "HDFCLIFE",
+          "change_percent": 3.69
         },
         "top_loser": {
-          "symbol": "ULTRACEMCO",
-          "change_percent": -0.29
+          "symbol": "SBILIFE",
+          "change_percent": -0.87
         },
         "status": "ok",
         "symbols": [
-          "AMBUJACEM",
-          "GRASIM",
-          "SHREECEM",
-          "ULTRACEMCO"
+          "HDFCLIFE",
+          "ICICIGI",
+          "LICI",
+          "MFSL",
+          "SBILIFE"
         ],
         "rank": 4
-      },
-      {
-        "sector": "PSU Banks",
-        "constituents": 8,
-        "priced": 8,
-        "coverage_pct": 100.0,
-        "avg_change_percent": 0.29,
-        "highlight": null,
-        "advances": 4,
-        "declines": 3,
-        "unchanged": 1,
-        "highlighted_up": 0,
-        "highlighted_down": 0,
-        "top_gainer": {
-          "symbol": "BANKBARODA",
-          "change_percent": 2.12
-        },
-        "top_loser": {
-          "symbol": "PNB",
-          "change_percent": -1.67
-        },
-        "status": "ok",
-        "symbols": [
-          "BANKBARODA",
-          "BANKINDIA",
-          "CANBK",
-          "INDIANB",
-          "MAHABANK",
-          "PNB",
-          "SBIN",
-          "UNIONBANK"
-        ],
-        "rank": 5
       },
       {
         "sector": "Pharma",
         "constituents": 13,
         "priced": 13,
         "coverage_pct": 100.0,
-        "avg_change_percent": -0.18,
+        "avg_change_percent": 1.23,
         "highlight": null,
-        "advances": 7,
-        "declines": 6,
+        "advances": 11,
+        "declines": 2,
         "unchanged": 0,
         "highlighted_up": 0,
-        "highlighted_down": 1,
+        "highlighted_down": 0,
         "top_gainer": {
-          "symbol": "BIOCON",
-          "change_percent": 3.13
+          "symbol": "SUNPHARMA",
+          "change_percent": 3.81
         },
         "top_loser": {
           "symbol": "DRREDDY",
-          "change_percent": -5.28
+          "change_percent": -3.13
         },
         "status": "ok",
         "symbols": [
@@ -248,27 +194,27 @@
           "TORNTPHARM",
           "ZYDUSLIFE"
         ],
-        "rank": 6
+        "rank": 5
       },
       {
         "sector": "Private Banks",
         "constituents": 12,
         "priced": 12,
         "coverage_pct": 100.0,
-        "avg_change_percent": -0.21,
+        "avg_change_percent": 1.02,
         "highlight": null,
-        "advances": 5,
-        "declines": 6,
-        "unchanged": 1,
+        "advances": 8,
+        "declines": 4,
+        "unchanged": 0,
         "highlighted_up": 0,
         "highlighted_down": 0,
         "top_gainer": {
           "symbol": "AXISBANK",
-          "change_percent": 3.47
+          "change_percent": 2.73
         },
         "top_loser": {
-          "symbol": "FEDERALBNK",
-          "change_percent": -2.18
+          "symbol": "YESBANK",
+          "change_percent": -0.55
         },
         "status": "ok",
         "symbols": [
@@ -285,211 +231,27 @@
           "UJJIVANSFB",
           "YESBANK"
         ],
-        "rank": 7
-      },
-      {
-        "sector": "Power",
-        "constituents": 12,
-        "priced": 12,
-        "coverage_pct": 100.0,
-        "avg_change_percent": -0.3,
-        "highlight": null,
-        "advances": 5,
-        "declines": 7,
-        "unchanged": 0,
-        "highlighted_up": 0,
-        "highlighted_down": 0,
-        "top_gainer": {
-          "symbol": "ADANIENSOL",
-          "change_percent": 2.64
-        },
-        "top_loser": {
-          "symbol": "ADANIGREEN",
-          "change_percent": -2.36
-        },
-        "status": "ok",
-        "symbols": [
-          "ADANIENSOL",
-          "ADANIGREEN",
-          "ADANIPOWER",
-          "INOXWIND",
-          "JSWENERGY",
-          "NHPC",
-          "NTPC",
-          "POWERGRID",
-          "PREMIERENE",
-          "SUZLON",
-          "TATAPOWER",
-          "WAAREEENER"
-        ],
-        "rank": 8
-      },
-      {
-        "sector": "Insurance",
-        "constituents": 5,
-        "priced": 5,
-        "coverage_pct": 100.0,
-        "avg_change_percent": -0.32,
-        "highlight": null,
-        "advances": 1,
-        "declines": 4,
-        "unchanged": 0,
-        "highlighted_up": 0,
-        "highlighted_down": 0,
-        "top_gainer": {
-          "symbol": "HDFCLIFE",
-          "change_percent": 2.58
-        },
-        "top_loser": {
-          "symbol": "SBILIFE",
-          "change_percent": -1.67
-        },
-        "status": "ok",
-        "symbols": [
-          "HDFCLIFE",
-          "ICICIGI",
-          "LICI",
-          "MFSL",
-          "SBILIFE"
-        ],
-        "rank": 9
-      },
-      {
-        "sector": "Healthcare",
-        "constituents": 3,
-        "priced": 3,
-        "coverage_pct": 100.0,
-        "avg_change_percent": -0.33,
-        "highlight": null,
-        "advances": 1,
-        "declines": 1,
-        "unchanged": 1,
-        "highlighted_up": 0,
-        "highlighted_down": 0,
-        "top_gainer": {
-          "symbol": "MAXHEALTH",
-          "change_percent": 0.22
-        },
-        "top_loser": {
-          "symbol": "FORTIS",
-          "change_percent": -1.21
-        },
-        "status": "ok",
-        "symbols": [
-          "APOLLOHOSP",
-          "FORTIS",
-          "MAXHEALTH"
-        ],
-        "rank": 10
-      },
-      {
-        "sector": "Oil & Gas",
-        "constituents": 8,
-        "priced": 8,
-        "coverage_pct": 100.0,
-        "avg_change_percent": -0.34,
-        "highlight": null,
-        "advances": 3,
-        "declines": 5,
-        "unchanged": 0,
-        "highlighted_up": 0,
-        "highlighted_down": 0,
-        "top_gainer": {
-          "symbol": "BPCL",
-          "change_percent": 2.64
-        },
-        "top_loser": {
-          "symbol": "RELIANCE",
-          "change_percent": -3.03
-        },
-        "status": "ok",
-        "symbols": [
-          "BPCL",
-          "GAIL",
-          "HINDPETRO",
-          "IOC",
-          "OIL",
-          "ONGC",
-          "PETRONET",
-          "RELIANCE"
-        ],
-        "rank": 11
-      },
-      {
-        "sector": "Telecom & Media",
-        "constituents": 3,
-        "priced": 3,
-        "coverage_pct": 100.0,
-        "avg_change_percent": -0.48,
-        "highlight": null,
-        "advances": 0,
-        "declines": 3,
-        "unchanged": 0,
-        "highlighted_up": 0,
-        "highlighted_down": 0,
-        "top_gainer": null,
-        "top_loser": {
-          "symbol": "IDEA",
-          "change_percent": -0.76
-        },
-        "status": "ok",
-        "symbols": [
-          "BHARTIARTL",
-          "IDEA",
-          "INDUSTOWER"
-        ],
-        "rank": 12
-      },
-      {
-        "sector": "Auto Ancillaries",
-        "constituents": 6,
-        "priced": 6,
-        "coverage_pct": 100.0,
-        "avg_change_percent": -0.53,
-        "highlight": null,
-        "advances": 2,
-        "declines": 3,
-        "unchanged": 1,
-        "highlighted_up": 0,
-        "highlighted_down": 0,
-        "top_gainer": {
-          "symbol": "BHARATFORG",
-          "change_percent": 0.71
-        },
-        "top_loser": {
-          "symbol": "TIINDIA",
-          "change_percent": -3.86
-        },
-        "status": "ok",
-        "symbols": [
-          "BHARATFORG",
-          "BOSCHLTD",
-          "MOTHERSON",
-          "SONACOMS",
-          "TIINDIA",
-          "UNOMINDA"
-        ],
-        "rank": 13
+        "rank": 6
       },
       {
         "sector": "NBFC & Financial Services",
         "constituents": 28,
         "priced": 28,
         "coverage_pct": 100.0,
-        "avg_change_percent": -0.65,
+        "avg_change_percent": 0.86,
         "highlight": null,
-        "advances": 10,
-        "declines": 18,
+        "advances": 17,
+        "declines": 11,
         "unchanged": 0,
-        "highlighted_up": 0,
+        "highlighted_up": 2,
         "highlighted_down": 0,
         "top_gainer": {
-          "symbol": "BAJAJFINSV",
-          "change_percent": 1.86
+          "symbol": "NAM-INDIA",
+          "change_percent": 5.91
         },
         "top_loser": {
           "symbol": "MUTHOOTFIN",
-          "change_percent": -4.91
+          "change_percent": -3.53
         },
         "status": "ok",
         "symbols": [
@@ -522,27 +284,201 @@
           "SBICARD",
           "SHRIRAMFIN"
         ],
-        "rank": 14
+        "rank": 7
+      },
+      {
+        "sector": "Consumer Durables & Retail",
+        "constituents": 19,
+        "priced": 19,
+        "coverage_pct": 100.0,
+        "avg_change_percent": 0.54,
+        "highlight": null,
+        "advances": 9,
+        "declines": 10,
+        "unchanged": 0,
+        "highlighted_up": 2,
+        "highlighted_down": 0,
+        "top_gainer": {
+          "symbol": "CROMPTON",
+          "change_percent": 7.56
+        },
+        "top_loser": {
+          "symbol": "KALYANKJIL",
+          "change_percent": -3.04
+        },
+        "status": "ok",
+        "symbols": [
+          "AMBER",
+          "ASIANPAINT",
+          "BLUESTARCO",
+          "CROMPTON",
+          "DIXON",
+          "DMART",
+          "ETERNAL",
+          "HAVELLS",
+          "INDHOTEL",
+          "JUBLFOOD",
+          "KALYANKJIL",
+          "NYKAA",
+          "PAGEIND",
+          "PGEL",
+          "SWIGGY",
+          "TITAN",
+          "TRENT",
+          "VMM",
+          "VOLTAS"
+        ],
+        "rank": 8
+      },
+      {
+        "sector": "Auto Ancillaries",
+        "constituents": 6,
+        "priced": 6,
+        "coverage_pct": 100.0,
+        "avg_change_percent": 0.5,
+        "highlight": null,
+        "advances": 5,
+        "declines": 1,
+        "unchanged": 0,
+        "highlighted_up": 0,
+        "highlighted_down": 0,
+        "top_gainer": {
+          "symbol": "MOTHERSON",
+          "change_percent": 1.67
+        },
+        "top_loser": {
+          "symbol": "TIINDIA",
+          "change_percent": -2.27
+        },
+        "status": "ok",
+        "symbols": [
+          "BHARATFORG",
+          "BOSCHLTD",
+          "MOTHERSON",
+          "SONACOMS",
+          "TIINDIA",
+          "UNOMINDA"
+        ],
+        "rank": 9
+      },
+      {
+        "sector": "Oil & Gas",
+        "constituents": 8,
+        "priced": 8,
+        "coverage_pct": 100.0,
+        "avg_change_percent": 0.32,
+        "highlight": null,
+        "advances": 5,
+        "declines": 3,
+        "unchanged": 0,
+        "highlighted_up": 0,
+        "highlighted_down": 0,
+        "top_gainer": {
+          "symbol": "BPCL",
+          "change_percent": 1.62
+        },
+        "top_loser": {
+          "symbol": "OIL",
+          "change_percent": -0.7
+        },
+        "status": "ok",
+        "symbols": [
+          "BPCL",
+          "GAIL",
+          "HINDPETRO",
+          "IOC",
+          "OIL",
+          "ONGC",
+          "PETRONET",
+          "RELIANCE"
+        ],
+        "rank": 10
+      },
+      {
+        "sector": "Cement",
+        "constituents": 4,
+        "priced": 4,
+        "coverage_pct": 100.0,
+        "avg_change_percent": -0.25,
+        "highlight": null,
+        "advances": 3,
+        "declines": 1,
+        "unchanged": 0,
+        "highlighted_up": 0,
+        "highlighted_down": 0,
+        "top_gainer": {
+          "symbol": "AMBUJACEM",
+          "change_percent": 0.3
+        },
+        "top_loser": {
+          "symbol": "GRASIM",
+          "change_percent": -1.52
+        },
+        "status": "ok",
+        "symbols": [
+          "AMBUJACEM",
+          "GRASIM",
+          "SHREECEM",
+          "ULTRACEMCO"
+        ],
+        "rank": 11
+      },
+      {
+        "sector": "Power",
+        "constituents": 12,
+        "priced": 12,
+        "coverage_pct": 100.0,
+        "avg_change_percent": -0.56,
+        "highlight": null,
+        "advances": 6,
+        "declines": 6,
+        "unchanged": 0,
+        "highlighted_up": 0,
+        "highlighted_down": 0,
+        "top_gainer": {
+          "symbol": "JSWENERGY",
+          "change_percent": 3.38
+        },
+        "top_loser": {
+          "symbol": "PREMIERENE",
+          "change_percent": -4.74
+        },
+        "status": "ok",
+        "symbols": [
+          "ADANIENSOL",
+          "ADANIGREEN",
+          "ADANIPOWER",
+          "INOXWIND",
+          "JSWENERGY",
+          "NHPC",
+          "NTPC",
+          "POWERGRID",
+          "PREMIERENE",
+          "SUZLON",
+          "TATAPOWER",
+          "WAAREEENER"
+        ],
+        "rank": 12
       },
       {
         "sector": "Capital Goods & Infra",
         "constituents": 27,
         "priced": 27,
         "coverage_pct": 100.0,
-        "avg_change_percent": -0.66,
+        "avg_change_percent": -0.74,
         "highlight": null,
-        "advances": 9,
-        "declines": 18,
+        "advances": 11,
+        "declines": 16,
         "unchanged": 0,
         "highlighted_up": 0,
-        "highlighted_down": 0,
+        "highlighted_down": 1,
         "top_gainer": {
-          "symbol": "INDIGO",
-          "change_percent": 2.92
+          "symbol": "LT",
+          "change_percent": 1.52
         },
         "top_loser": {
           "symbol": "GVT&D",
-          "change_percent": -4.22
+          "change_percent": -5.15
         },
         "status": "ok",
         "symbols": [
@@ -574,6 +510,70 @@
           "SOLARINDS",
           "SUPREMEIND"
         ],
+        "rank": 13
+      },
+      {
+        "sector": "Telecom & Media",
+        "constituents": 3,
+        "priced": 3,
+        "coverage_pct": 100.0,
+        "avg_change_percent": -0.75,
+        "highlight": null,
+        "advances": 2,
+        "declines": 1,
+        "unchanged": 0,
+        "highlighted_up": 0,
+        "highlighted_down": 0,
+        "top_gainer": {
+          "symbol": "INDUSTOWER",
+          "change_percent": 0.91
+        },
+        "top_loser": {
+          "symbol": "IDEA",
+          "change_percent": -3.98
+        },
+        "status": "ok",
+        "symbols": [
+          "BHARTIARTL",
+          "IDEA",
+          "INDUSTOWER"
+        ],
+        "rank": 14
+      },
+      {
+        "sector": "Metals & Mining",
+        "constituents": 11,
+        "priced": 11,
+        "coverage_pct": 100.0,
+        "avg_change_percent": -0.76,
+        "highlight": null,
+        "advances": 2,
+        "declines": 9,
+        "unchanged": 0,
+        "highlighted_up": 0,
+        "highlighted_down": 0,
+        "top_gainer": {
+          "symbol": "HINDALCO",
+          "change_percent": 1.57
+        },
+        "top_loser": {
+          "symbol": "JINDALSTEL",
+          "change_percent": -1.95
+        },
+        "status": "ok",
+        "symbols": [
+          "APLAPOLLO",
+          "COALINDIA",
+          "HINDALCO",
+          "HINDZINC",
+          "JINDALSTEL",
+          "JSWSTEEL",
+          "NATIONALUM",
+          "NMDC",
+          "SAIL",
+          "TATASTEEL",
+          "VEDL"
+        ],
         "rank": 15
       },
       {
@@ -581,20 +581,20 @@
         "constituents": 14,
         "priced": 14,
         "coverage_pct": 100.0,
-        "avg_change_percent": -1.44,
+        "avg_change_percent": -1.04,
         "highlight": null,
-        "advances": 5,
-        "declines": 9,
+        "advances": 6,
+        "declines": 8,
         "unchanged": 0,
         "highlighted_up": 0,
         "highlighted_down": 1,
         "top_gainer": {
-          "symbol": "MARICO",
-          "change_percent": 2.67
+          "symbol": "TATACONSUM",
+          "change_percent": 1.05
         },
         "top_loser": {
           "symbol": "PATANJALI",
-          "change_percent": -16.02
+          "change_percent": -10.29
         },
         "status": "ok",
         "symbols": [
@@ -616,87 +616,24 @@
         "rank": 16
       },
       {
-        "sector": "Metals & Mining",
-        "constituents": 11,
-        "priced": 11,
-        "coverage_pct": 100.0,
-        "avg_change_percent": -2.42,
-        "highlight": "DOWN",
-        "advances": 1,
-        "declines": 10,
-        "unchanged": 0,
-        "highlighted_up": 0,
-        "highlighted_down": 0,
-        "top_gainer": {
-          "symbol": "COALINDIA",
-          "change_percent": 0.09
-        },
-        "top_loser": {
-          "symbol": "JSWSTEEL",
-          "change_percent": -3.78
-        },
-        "status": "ok",
-        "symbols": [
-          "APLAPOLLO",
-          "COALINDIA",
-          "HINDALCO",
-          "HINDZINC",
-          "JINDALSTEL",
-          "JSWSTEEL",
-          "NATIONALUM",
-          "NMDC",
-          "SAIL",
-          "TATASTEEL",
-          "VEDL"
-        ],
-        "rank": 17
-      },
-      {
-        "sector": "Chemicals",
-        "constituents": 5,
-        "priced": 5,
-        "coverage_pct": 100.0,
-        "avg_change_percent": -3.06,
-        "highlight": "DOWN",
-        "advances": 1,
-        "declines": 4,
-        "unchanged": 0,
-        "highlighted_up": 0,
-        "highlighted_down": 1,
-        "top_gainer": {
-          "symbol": "PIDILITIND",
-          "change_percent": 5.0
-        },
-        "top_loser": {
-          "symbol": "PIIND",
-          "change_percent": -15.91
-        },
-        "status": "ok",
-        "symbols": [
-          "ASTRAL",
-          "PIDILITIND",
-          "PIIND",
-          "SRF",
-          "UPL"
-        ],
-        "rank": 18
-      },
-      {
         "sector": "IT",
         "constituents": 14,
         "priced": 14,
         "coverage_pct": 100.0,
-        "avg_change_percent": -3.2,
-        "highlight": "DOWN",
-        "advances": 0,
-        "declines": 14,
+        "avg_change_percent": -1.66,
+        "highlight": null,
+        "advances": 3,
+        "declines": 11,
         "unchanged": 0,
         "highlighted_up": 0,
         "highlighted_down": 2,
-        "top_gainer": null,
+        "top_gainer": {
+          "symbol": "COFORGE",
+          "change_percent": 2.3
+        },
         "top_loser": {
           "symbol": "TATAELXSI",
-          "change_percent": -6.34
+          "change_percent": -5.9
         },
         "status": "ok",
         "symbols": [
@@ -715,6 +652,66 @@
           "TECHM",
           "WIPRO"
         ],
+        "rank": 17
+      },
+      {
+        "sector": "PSU Banks",
+        "constituents": 8,
+        "priced": 8,
+        "coverage_pct": 100.0,
+        "avg_change_percent": -2.4,
+        "highlight": "DOWN",
+        "advances": 0,
+        "declines": 8,
+        "unchanged": 0,
+        "highlighted_up": 0,
+        "highlighted_down": 1,
+        "top_gainer": null,
+        "top_loser": {
+          "symbol": "UNIONBANK",
+          "change_percent": -5.31
+        },
+        "status": "ok",
+        "symbols": [
+          "BANKBARODA",
+          "BANKINDIA",
+          "CANBK",
+          "INDIANB",
+          "MAHABANK",
+          "PNB",
+          "SBIN",
+          "UNIONBANK"
+        ],
+        "rank": 18
+      },
+      {
+        "sector": "Chemicals",
+        "constituents": 5,
+        "priced": 5,
+        "coverage_pct": 100.0,
+        "avg_change_percent": -3.64,
+        "highlight": "DOWN",
+        "advances": 2,
+        "declines": 3,
+        "unchanged": 0,
+        "highlighted_up": 0,
+        "highlighted_down": 1,
+        "top_gainer": {
+          "symbol": "PIDILITIND",
+          "change_percent": 2.81
+        },
+        "top_loser": {
+          "symbol": "PIIND",
+          "change_percent": -15.68
+        },
+        "status": "ok",
+        "symbols": [
+          "ASTRAL",
+          "PIDILITIND",
+          "PIIND",
+          "SRF",
+          "UPL"
+        ],
         "rank": 19
       }
     ],
@@ -723,20 +720,20 @@
       "constituents": 9,
       "priced": 9,
       "coverage_pct": 100.0,
-      "avg_change_percent": -2.2,
-      "highlight": "DOWN",
-      "advances": 2,
-      "declines": 7,
+      "avg_change_percent": -0.18,
+      "highlight": null,
+      "advances": 6,
+      "declines": 3,
       "unchanged": 0,
       "highlighted_up": 0,
-      "highlighted_down": 2,
+      "highlighted_down": 1,
       "top_gainer": {
-        "symbol": "DATAPATTNS",
-        "change_percent": 1.8
+        "symbol": "NAVINFLUOR",
+        "change_percent": 2.41
       },
       "top_loser": {
-        "symbol": "APARINDS",
-        "change_percent": -6.87
+        "symbol": "KARURVYSYA",
+        "change_percent": -5.85
       },
       "status": "ok",
       "symbols": [
