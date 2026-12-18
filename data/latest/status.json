@@ -1,16 +1,16 @@
 {
   "token": {
     "method": "totp",
-    "expires_at": "2026-12-19T15:02:10+05:30",
+    "expires_at": "2026-12-19T15:30:58+05:30",
     "state": "ok",
-    "last_check": "2026-12-18T15:02:11+05:30",
+    "last_check": "2026-12-18T15:30:58+05:30",
     "last_result": "ok",
     "message": "check-auth"
   },
-  "updated_at": "2026-12-18T15:03:23+05:30",
+  "updated_at": "2026-12-18T15:31:05+05:30",
   "jobs": {
     "build_universe": {
-      "last_run": "2026-12-18T15:02:17+05:30",
+      "last_run": "2026-12-18T15:31:04+05:30",
       "result": "ok",
       "message": "218 F&O stocks"
     },
@@ -20,12 +20,12 @@
       "message": "218 stocks"
     },
     "sectors": {
-      "last_run": "2026-12-18T15:03:23+05:30",
+      "last_run": "2026-12-18T15:31:05+05:30",
       "result": "ok",
-      "message": "previous_close block updated"
+      "message": "premarket block updated"
     },
     "premarket": {
-      "last_run": "2026-12-17T15:59:55+05:30",
+      "last_run": "2026-12-18T15:31:05+05:30",
       "result": "ok",
       "message": "218 stocks"
     }
@@ -34,12 +34,12 @@
     {
       "job": "build_universe",
       "message": "9 F&O stocks have no sector in sectors.json: ACUTAAS, APARINDS, COROMANDEL, CUB, DATAPATTNS, ICICILIFE, KARURVYSYA, NAVINFLUOR, SYRMA",
-      "at": "2026-12-18T15:02:17+05:30"
+      "at": "2026-12-18T15:31:04+05:30"
     },
     {
       "job": "build_universe",
       "message": "4 symbols in sectors.json are not in today's F&O universe (ignored): BAJAJHLDNG, ICICIPRULI, IEX, IREDA",
-      "at": "2026-12-18T15:02:17+05:30"
+      "at": "2026-12-18T15:31:04+05:30"
     }
   ]
 }
