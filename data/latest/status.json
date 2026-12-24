@@ -1,16 +1,16 @@
 {
   "token": {
     "method": "totp",
-    "expires_at": "2026-12-25T15:47:47+05:30",
+    "expires_at": "2026-12-25T16:24:26+05:30",
     "state": "ok",
-    "last_check": "2026-12-24T15:47:47+05:30",
+    "last_check": "2026-12-24T16:24:26+05:30",
     "last_result": "ok",
     "message": "check-auth"
   },
-  "updated_at": "2026-12-24T15:48:51+05:30",
+  "updated_at": "2026-12-24T16:24:33+05:30",
   "jobs": {
     "build_universe": {
-      "last_run": "2026-12-24T15:47:52+05:30",
+      "last_run": "2026-12-24T16:24:32+05:30",
       "result": "ok",
       "message": "218 F&O stocks"
     },
@@ -20,31 +20,36 @@
       "message": "218 stocks"
     },
     "sectors": {
-      "last_run": "2026-12-24T15:48:51+05:30",
+      "last_run": "2026-12-24T16:24:33+05:30",
       "result": "ok",
-      "message": "previous_close block updated"
+      "message": "premarket block updated"
     },
     "premarket": {
-      "last_run": "2026-12-23T16:21:56+05:30",
+      "last_run": "2026-12-24T16:24:33+05:30",
       "result": "ok",
       "message": "218 stocks"
     }
   },
   "alerts": [
     {
+      "job": "previous_close",
+      "message": "125 quote/candle previous-close mismatches: 360ONE (quote 1233.70 vs candle 1262.00), ACUTAAS (quote 4540.00 vs candle 4525.00), ADANIENSOL (quote 1258.00 vs candle 1230.40), ADANIENT (quote 2286.80 vs candle 2260.00), ADANIGREEN (quote 1072.20 vs candle 1054.50), ADANIPORTS (quote 1797.30 vs candle 1823.90), ADANIPOWER (quote 191.00 vs candle 189.26), ALKEM (quote 5275.50 vs candle 5321.00), AMBER (quote 6342.00 vs candle 6419.00), AMBUJACEM (quote 327.90 vs candle 330.00), ANANDRATHI (quote 2480.00 vs candle 2502.00), ANGELONE (quote 375.65 vs candle 379.00), APARINDS (quote 14960.00 vs candle 15202.00), APLAPOLLO (quote 1600.00 vs candle 1619.00), APOLLOHOSP (quote 9457.50 vs candle 9484.50), ASHOKLEY (quote 140.51 vs candle 142.00), ASIANPAINT (quote 2470.00 vs candle 2515.00), ASTRAL (quote 1132.00 vs candle 1167.70), AUBANK (quote 952.00 vs candle 953.70), AUROPHARMA (quote 1928.50 vs candle 1938.00)",
+      "at": "2026-12-24T15:48:51+05:30"
+    },
+    {
       "job": "build_universe",
       "message": "9 F&O stocks have no sector in sectors.json: ACUTAAS, APARINDS, COROMANDEL, CUB, DATAPATTNS, ICICILIFE, KARURVYSYA, NAVINFLUOR, SYRMA",
-      "at": "2026-12-24T15:47:52+05:30"
+      "at": "2026-12-24T16:24:32+05:30"
     },
     {
       "job": "build_universe",
       "message": "4 symbols in sectors.json are not in today's F&O universe (ignored): BAJAJHLDNG, ICICIPRULI, IEX, IREDA",
-      "at": "2026-12-24T15:47:52+05:30"
+      "at": "2026-12-24T16:24:32+05:30"
     },
     {
-      "job": "previous_close",
-      "message": "125 quote/candle previous-close mismatches: 360ONE (quote 1233.70 vs candle 1262.00), ACUTAAS (quote 4540.00 vs candle 4525.00), ADANIENSOL (quote 1258.00 vs candle 1230.40), ADANIENT (quote 2286.80 vs candle 2260.00), ADANIGREEN (quote 1072.20 vs candle 1054.50), ADANIPORTS (quote 1797.30 vs candle 1823.90), ADANIPOWER (quote 191.00 vs candle 189.26), ALKEM (quote 5275.50 vs candle 5321.00), AMBER (quote 6342.00 vs candle 6419.00), AMBUJACEM (quote 327.90 vs candle 330.00), ANANDRATHI (quote 2480.00 vs candle 2502.00), ANGELONE (quote 375.65 vs candle 379.00), APARINDS (quote 14960.00 vs candle 15202.00), APLAPOLLO (quote 1600.00 vs candle 1619.00), APOLLOHOSP (quote 9457.50 vs candle 9484.50), ASHOKLEY (quote 140.51 vs candle 142.00), ASIANPAINT (quote 2470.00 vs candle 2515.00), ASTRAL (quote 1132.00 vs candle 1167.70), AUBANK (quote 952.00 vs candle 953.70), AUROPHARMA (quote 1928.50 vs candle 1938.00)",
-      "at": "2026-12-24T15:48:51+05:30"
+      "job": "premarket",
+      "message": "125 Dhan/NSE previous-close mismatches: 360ONE (Dhan 1233.70 vs NSE 1262.00), ACUTAAS (Dhan 4540.00 vs NSE 4525.00), ADANIENSOL (Dhan 1258.00 vs NSE 1230.40), ADANIENT (Dhan 2286.80 vs NSE 2260.00), ADANIGREEN (Dhan 1072.20 vs NSE 1054.50), ADANIPORTS (Dhan 1797.30 vs NSE 1823.90), ADANIPOWER (Dhan 191.00 vs NSE 189.26), ALKEM (Dhan 5275.50 vs NSE 5321.00), AMBER (Dhan 6342.00 vs NSE 6419.00), AMBUJACEM (Dhan 327.90 vs NSE 330.00), ANANDRATHI (Dhan 2480.00 vs NSE 2502.00), ANGELONE (Dhan 375.65 vs NSE 379.00), APARINDS (Dhan 14960.00 vs NSE 15202.00), APLAPOLLO (Dhan 1600.00 vs NSE 1619.00), APOLLOHOSP (Dhan 9457.50 vs NSE 9484.50), ASHOKLEY (Dhan 140.51 vs NSE 142.00), ASIANPAINT (Dhan 2470.00 vs NSE 2515.00), ASTRAL (Dhan 1132.00 vs NSE 1167.70), AUBANK (Dhan 952.00 vs NSE 953.70), AUROPHARMA (Dhan 1928.50 vs NSE 1938.00)",
+      "at": "2026-12-24T16:24:33+05:30"
     }
   ]
 }
