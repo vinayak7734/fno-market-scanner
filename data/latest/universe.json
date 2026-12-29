@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "dataset": "universe",
   "trade_date": "2026-12-29",
-  "generated_at": "2026-12-29T16:25:11+05:30",
+  "generated_at": "2026-12-29T17:06:49+05:30",
   "source": {
     "provider": "DHAN",
     "method": "instrument_master_detailed",
