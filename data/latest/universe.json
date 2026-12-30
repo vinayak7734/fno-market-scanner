@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "dataset": "universe",
-  "trade_date": "2026-12-29",
-  "generated_at": "2026-12-29T17:06:49+05:30",
+  "trade_date": "2026-12-30",
+  "generated_at": "2026-12-30T16:11:47+05:30",
   "source": {
     "provider": "DHAN",
     "method": "instrument_master_detailed",
@@ -10,7 +10,7 @@
   },
   "status": "ok",
   "status_reason": null,
-  "count": 218,
+  "count": 224,
   "stocks": [
     {
       "symbol": "360ONE",
@@ -405,6 +405,13 @@
       "name": "CUMMINS INDIA LTD"
     },
     {
+      "symbol": "CUPID",
+      "security_id": "18520",
+      "sector": "Unmapped",
+      "lot_size": 1200,
+      "name": "CUPID LIMITED"
+    },
+    {
       "symbol": "DABUR",
       "security_id": "772",
       "sector": "FMCG",
@@ -552,6 +559,13 @@
       "name": "GRASIM INDUSTRIES LTD"
     },
     {
+      "symbol": "GROWW",
+      "security_id": "759806",
+      "sector": "Unmapped",
+      "lot_size": 2200,
+      "name": "BILLIONBRAINS GARAGE VN L"
+    },
+    {
       "symbol": "GVT&D",
       "security_id": "16783",
       "sector": "Capital Goods & Infra",
@@ -571,6 +585,13 @@
       "sector": "Consumer Durables & Retail",
       "lot_size": 500,
       "name": "HAVELLS INDIA LIMITED"
+    },
+    {
+      "symbol": "HBLENGINE",
+      "security_id": "13966",
+      "sector": "Unmapped",
+      "lot_size": 700,
+      "name": "HBL ENGINEERING LTD"
     },
     {
       "symbol": "HCLTECH",
@@ -720,13 +741,6 @@
       "name": "INFOSYS LIMITED"
     },
     {
-      "symbol": "INOXWIND",
-      "security_id": "7852",
-      "sector": "Power",
-      "lot_size": 6400,
-      "name": "INOX WIND LIMITED"
-    },
-    {
       "symbol": "IOC",
       "security_id": "1624",
       "sector": "Oil & Gas",
@@ -839,6 +853,13 @@
       "name": "LAURUS LABS LIMITED"
     },
     {
+      "symbol": "LENSKART",
+      "security_id": "759605",
+      "sector": "Unmapped",
+      "lot_size": 725,
+      "name": "LENSKART SOLUTIONS LTD"
+    },
+    {
       "symbol": "LICHSGFIN",
       "security_id": "1997",
       "sector": "NBFC & Financial Services",
@@ -851,6 +872,13 @@
       "sector": "Insurance",
       "lot_size": 1400,
       "name": "LIFE INSURA CORP OF INDIA"
+    },
+    {
+      "symbol": "LLOYDSME",
+      "security_id": "17313",
+      "sector": "Unmapped",
+      "lot_size": 350,
+      "name": "LLOYDS METALS N ENERGY L"
     },
     {
       "symbol": "LODHA",
@@ -1392,6 +1420,13 @@
       "name": "TATA CONSULTANCY SERV LT"
     },
     {
+      "symbol": "TDPOWERSYS",
+      "security_id": "25178",
+      "sector": "Unmapped",
+      "lot_size": 800,
+      "name": "TD POWER SYSTEMS LTD."
+    },
+    {
       "symbol": "TECHM",
       "security_id": "13538",
       "sector": "IT",
@@ -1525,6 +1560,13 @@
       "name": "WIPRO LTD"
     },
     {
+      "symbol": "WOCKPHARMA",
+      "security_id": "7506",
+      "sector": "Unmapped",
+      "lot_size": 225,
+      "name": "WOCKHARDT LIMITED"
+    },
+    {
       "symbol": "YESBANK",
       "security_id": "11915",
       "sector": "Private Banks",
@@ -1544,11 +1586,18 @@
     "APARINDS",
     "COROMANDEL",
     "CUB",
+    "CUPID",
     "DATAPATTNS",
+    "GROWW",
+    "HBLENGINE",
     "ICICILIFE",
     "KARURVYSYA",
+    "LENSKART",
+    "LLOYDSME",
     "NAVINFLUOR",
-    "SYRMA"
+    "SYRMA",
+    "TDPOWERSYS",
+    "WOCKPHARMA"
   ],
   "missing_equity": [],
   "mapped_by_symbol": []
