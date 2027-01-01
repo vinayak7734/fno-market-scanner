@@ -1,16 +1,16 @@
 {
   "token": {
     "method": "totp",
-    "expires_at": "2027-01-02T16:30:00+05:30",
+    "expires_at": "2027-01-02T17:18:46+05:30",
     "state": "ok",
-    "last_check": "2027-01-01T16:30:01+05:30",
+    "last_check": "2027-01-01T17:18:47+05:30",
     "last_result": "ok",
     "message": "check-auth"
   },
-  "updated_at": "2027-01-01T16:31:13+05:30",
+  "updated_at": "2027-01-01T17:18:53+05:30",
   "jobs": {
     "build_universe": {
-      "last_run": "2027-01-01T16:30:07+05:30",
+      "last_run": "2027-01-01T17:18:52+05:30",
       "result": "ok",
       "message": "224 F&O stocks"
     },
@@ -20,36 +20,36 @@
       "message": "224 stocks"
     },
     "sectors": {
-      "last_run": "2027-01-01T16:31:13+05:30",
+      "last_run": "2027-01-01T17:18:53+05:30",
       "result": "ok",
-      "message": "previous_close block updated"
+      "message": "premarket block updated"
     },
     "premarket": {
-      "last_run": "2026-12-31T17:02:14+05:30",
+      "last_run": "2027-01-01T17:18:53+05:30",
       "result": "ok",
       "message": "224 stocks"
     }
   },
   "alerts": [
     {
-      "job": "premarket",
-      "message": "215 Dhan/NSE previous-close mismatches: 360ONE (Dhan 1285.00 vs NSE 1264.00), ABB (Dhan 7599.00 vs NSE 7421.00), ABCAPITAL (Dhan 408.20 vs NSE 395.10), ACUTAAS (Dhan 4255.00 vs NSE 4200.00), ADANIENSOL (Dhan 1231.30 vs NSE 1204.00), ADANIENT (Dhan 2248.50 vs NSE 2256.50), ADANIGREEN (Dhan 1061.40 vs NSE 1036.00), ADANIPORTS (Dhan 1858.00 vs NSE 1836.00), ADANIPOWER (Dhan 186.65 vs NSE 181.10), ALKEM (Dhan 5304.50 vs NSE 5242.00), AMBER (Dhan 6100.00 vs NSE 6090.00), AMBUJACEM (Dhan 320.00 vs NSE 320.70), ANANDRATHI (Dhan 2490.00 vs NSE 2465.00), ANGELONE (Dhan 388.80 vs NSE 374.25), APARINDS (Dhan 14449.00 vs NSE 13947.00), APLAPOLLO (Dhan 1570.00 vs NSE 1575.00), APOLLOHOSP (Dhan 9618.00 vs NSE 9373.50), ASHOKLEY (Dhan 133.44 vs NSE 130.90), ASIANPAINT (Dhan 2451.10 vs NSE 2419.90), ASTRAL (Dhan 1105.00 vs NSE 1125.00)",
-      "at": "2026-12-31T17:02:14+05:30"
+      "job": "previous_close",
+      "message": "210 quote/candle previous-close mismatches: 360ONE (quote 1292.00 vs candle 1285.00), ABB (quote 7505.00 vs candle 7599.00), ABCAPITAL (quote 411.85 vs candle 408.20), ACUTAAS (quote 4312.00 vs candle 4255.00), ADANIENSOL (quote 1236.00 vs candle 1231.30), ADANIENT (quote 2237.00 vs candle 2248.50), ADANIGREEN (quote 1063.00 vs candle 1061.40), ADANIPORTS (quote 1817.90 vs candle 1858.00), ADANIPOWER (quote 187.09 vs candle 186.65), ALKEM (quote 5275.00 vs candle 5304.50), AMBER (quote 6058.00 vs candle 6100.00), AMBUJACEM (quote 321.85 vs candle 320.00), ANANDRATHI (quote 2475.00 vs candle 2490.00), ANGELONE (quote 394.60 vs candle 388.80), APARINDS (quote 14470.00 vs candle 14449.00), APLAPOLLO (quote 1538.00 vs candle 1570.00), APOLLOHOSP (quote 9628.50 vs candle 9618.00), ASHOKLEY (quote 134.47 vs candle 133.44), ASTRAL (quote 1087.60 vs candle 1105.00), ATHERENERG (quote 2104.00 vs candle 2097.70)",
+      "at": "2027-01-01T16:31:13+05:30"
     },
     {
       "job": "build_universe",
       "message": "16 F&O stocks have no sector in sectors.json: ACUTAAS, APARINDS, COROMANDEL, CUB, CUPID, DATAPATTNS, GROWW, HBLENGINE, ICICILIFE, KARURVYSYA, LENSKART, LLOYDSME, NAVINFLUOR, SYRMA, TDPOWERSYS, WOCKPHARMA",
-      "at": "2027-01-01T16:30:07+05:30"
+      "at": "2027-01-01T17:18:52+05:30"
     },
     {
       "job": "build_universe",
       "message": "5 symbols in sectors.json are not in today's F&O universe (ignored): BAJAJHLDNG, ICICIPRULI, IEX, INOXWIND, IREDA",
-      "at": "2027-01-01T16:30:07+05:30"
+      "at": "2027-01-01T17:18:52+05:30"
     },
     {
-      "job": "previous_close",
-      "message": "210 quote/candle previous-close mismatches: 360ONE (quote 1292.00 vs candle 1285.00), ABB (quote 7505.00 vs candle 7599.00), ABCAPITAL (quote 411.85 vs candle 408.20), ACUTAAS (quote 4312.00 vs candle 4255.00), ADANIENSOL (quote 1236.00 vs candle 1231.30), ADANIENT (quote 2237.00 vs candle 2248.50), ADANIGREEN (quote 1063.00 vs candle 1061.40), ADANIPORTS (quote 1817.90 vs candle 1858.00), ADANIPOWER (quote 187.09 vs candle 186.65), ALKEM (quote 5275.00 vs candle 5304.50), AMBER (quote 6058.00 vs candle 6100.00), AMBUJACEM (quote 321.85 vs candle 320.00), ANANDRATHI (quote 2475.00 vs candle 2490.00), ANGELONE (quote 394.60 vs candle 388.80), APARINDS (quote 14470.00 vs candle 14449.00), APLAPOLLO (quote 1538.00 vs candle 1570.00), APOLLOHOSP (quote 9628.50 vs candle 9618.00), ASHOKLEY (quote 134.47 vs candle 133.44), ASTRAL (quote 1087.60 vs candle 1105.00), ATHERENERG (quote 2104.00 vs candle 2097.70)",
-      "at": "2027-01-01T16:31:13+05:30"
+      "job": "premarket",
+      "message": "210 Dhan/NSE previous-close mismatches: 360ONE (Dhan 1292.00 vs NSE 1285.00), ABB (Dhan 7505.00 vs NSE 7599.00), ABCAPITAL (Dhan 411.85 vs NSE 408.20), ACUTAAS (Dhan 4312.00 vs NSE 4255.00), ADANIENSOL (Dhan 1236.00 vs NSE 1231.30), ADANIENT (Dhan 2237.00 vs NSE 2248.50), ADANIGREEN (Dhan 1063.00 vs NSE 1061.40), ADANIPORTS (Dhan 1817.90 vs NSE 1858.00), ADANIPOWER (Dhan 187.09 vs NSE 186.65), ALKEM (Dhan 5275.00 vs NSE 5304.50), AMBER (Dhan 6058.00 vs NSE 6100.00), AMBUJACEM (Dhan 321.85 vs NSE 320.00), ANANDRATHI (Dhan 2475.00 vs NSE 2490.00), ANGELONE (Dhan 394.60 vs NSE 388.80), APARINDS (Dhan 14470.00 vs NSE 14449.00), APLAPOLLO (Dhan 1538.00 vs NSE 1570.00), APOLLOHOSP (Dhan 9628.50 vs NSE 9618.00), ASHOKLEY (Dhan 134.47 vs NSE 133.44), ASTRAL (Dhan 1087.60 vs NSE 1105.00), ATHERENERG (Dhan 2104.00 vs NSE 2097.70)",
+      "at": "2027-01-01T17:18:53+05:30"
     }
   ]
 }
